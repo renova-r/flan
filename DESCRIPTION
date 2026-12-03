@@ -1,6 +1,5 @@
 Package: flan
-Version: 1.0
-Date: 2024-08-22
+Version: 1.0.9001
 Type: Package
 Title: FLuctuation ANalysis on Mutation Models
 Authors@R: c(person("Adrien","Mazoyer", role =c("aut","cre"),email="adrien.mazoyer@math.univ-toulouse.fr"),
@@ -13,6 +12,7 @@ Author: Adrien Mazoyer [aut, cre],
   Bernard Ycart [aut]
 Maintainer: Adrien Mazoyer <adrien.mazoyer@math.univ-toulouse.fr>
 Description: Tools for fluctuations analysis of mutant cells counts. Main reference is A. Mazoyer, R. Drouilhet, S. Despreaux and B. Ycart (2017)  <doi:10.32614/RJ-2017-029>.
+    Compatibility updates by Renova.
 License: GPL
 URL: https://www.r-project.org, https://github.com/AdriMaz/flan
 BugReports: https://github.com/AdriMaz/flan/issues
